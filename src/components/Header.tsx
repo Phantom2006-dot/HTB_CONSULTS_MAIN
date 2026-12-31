@@ -195,7 +195,7 @@ export const Header: React.FC<HeaderProps> = ({ onOpenSearch, onOpenConsultation
                   return (
                     <Link
                       key={service.id}
-                      to={`/services#${service.id}`}
+                      to={service.path}
                       onClick={closeMenus}
                       aria-current={active ? 'location' : undefined}
                       className={`focus-visible-brand group flex items-start gap-3 rounded-lg border p-2.5 transition-colors ${active ? 'border-[#FFB81C]/50 bg-white/10' : 'border-transparent hover:border-white/10 hover:bg-white/5'}`}
@@ -216,6 +216,8 @@ export const Header: React.FC<HeaderProps> = ({ onOpenSearch, onOpenConsultation
 
           <Link to="/case-studies" aria-current={isRoute('/case-studies') ? 'page' : undefined} className={routeClass(isRoute('/case-studies'))}>Case Studies</Link>
           <Link to="/insights" aria-current={isRoute('/insights') ? 'page' : undefined} className={routeClass(isRoute('/insights'))}>Insights</Link>
+          <Link to="/publishing" aria-current={isRoute('/publishing') ? 'page' : undefined} className={routeClass(isRoute('/publishing'))}>Publishing</Link>
+          <Link to="/foundersclub" aria-current={isRoute('/foundersclub') ? 'page' : undefined} className={routeClass(isRoute('/foundersclub'))}>Founders Club</Link>
           <a href={ACADEMY_SITE_URL} target="_blank" rel="noopener noreferrer" className={`${routeClass(false)} inline-flex items-center gap-1.5`}>
             Academy <ExternalLink className="h-3 w-3 text-slate-400" aria-hidden="true" />
           </a>
@@ -345,7 +347,7 @@ export const Header: React.FC<HeaderProps> = ({ onOpenSearch, onOpenConsultation
                       return (
                         <Link
                           key={service.id}
-                          to={`/services#${service.id}`}
+                          to={service.path}
                           onClick={closeMenus}
                           aria-current={active ? 'location' : undefined}
                           className={`focus-visible-brand flex min-h-10 items-center gap-3 rounded-lg border px-3 py-2 transition-colors ${active ? 'border-[#FFB81C]/25 bg-white/[0.08] text-white' : 'border-transparent text-slate-300 hover:border-white/10 hover:bg-white/[0.05] hover:text-white'}`}
@@ -362,6 +364,8 @@ export const Header: React.FC<HeaderProps> = ({ onOpenSearch, onOpenConsultation
               {[
                 ['04', 'Case Studies', '/case-studies'],
                 ['05', 'Insights', '/insights'],
+                ['06', 'Founders Club', '/foundersclub'],
+                ['07', 'Publishing', '/publishing'],
               ].map(([number, label, path]) => {
                 const active = isRoute(path);
                 return (
@@ -380,7 +384,7 @@ export const Header: React.FC<HeaderProps> = ({ onOpenSearch, onOpenConsultation
               })}
 
               <a href={ACADEMY_SITE_URL} target="_blank" rel="noopener noreferrer" onClick={closeMenus} className="focus-visible-brand group flex min-h-12 items-center gap-3 rounded-xl border border-transparent px-3 text-slate-200 transition-colors hover:border-white/10 hover:bg-white/[0.05]">
-                <span className="w-7 font-mono text-[10px] text-slate-500">06</span>
+                <span className="w-7 font-mono text-[10px] text-slate-500">07</span>
                 <span className="flex-1 text-sm font-semibold">Academy</span>
                 <ExternalLink className="h-4 w-4 text-slate-500 transition-colors group-hover:text-[#FFB81C]" aria-hidden="true" />
               </a>
@@ -391,7 +395,7 @@ export const Header: React.FC<HeaderProps> = ({ onOpenSearch, onOpenConsultation
                 aria-current={isRoute('/contact') ? 'page' : undefined}
                 className={`focus-visible-brand group flex min-h-12 items-center gap-3 rounded-xl border px-3 transition-colors ${isRoute('/contact') ? 'border-[#FFB81C]/30 bg-[#FFB81C]/[0.08] text-white' : 'border-transparent text-slate-200 hover:border-white/10 hover:bg-white/[0.05]'}`}
               >
-                <span className={`w-7 font-mono text-[10px] ${isRoute('/contact') ? 'text-[#FFB81C]' : 'text-slate-500'}`}>07</span>
+                <span className={`w-7 font-mono text-[10px] ${isRoute('/contact') ? 'text-[#FFB81C]' : 'text-slate-500'}`}>08</span>
                 <span className="flex-1 text-sm font-semibold">Contact</span>
                 <ArrowRight className={`h-4 w-4 transition-transform group-hover:translate-x-0.5 ${isRoute('/contact') ? 'text-[#FFB81C]' : 'text-slate-500'}`} aria-hidden="true" />
               </Link>

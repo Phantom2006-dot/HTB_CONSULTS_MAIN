@@ -3,6 +3,8 @@ import { PageHero } from '../components/PageHero';
 import { AboutSection } from '../components/AboutSection';
 import { FounderProfileSection } from '../components/FounderProfileSection';
 import { ApproachSection } from '../components/ApproachSection';
+import { StrategicPrioritiesSection } from '../components/StrategicPrioritiesSection';
+import { AiFrameworkSection } from '../components/AiFrameworkSection';
 import { VISUAL_ASSETS } from '../config/visualAssets';
 
 interface AboutPageProps {
@@ -14,14 +16,16 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onLearnMoreServices, onBoo
   <>
     <PageHero
       eyebrow="About HTB Consult"
-      title="People. Insight. Practical Solutions."
-      description="A collaborative UK consultancy connecting clear thinking with practical delivery for organisations ready to make meaningful progress."
+      title="Meet HTB Consult"
+      description="We’re a UK-based business and digital transformation consultancy in Chesterfield, Derbyshire. We help organisations improve operations, adopt new technologies and build lasting capabilities."
       image={VISUAL_ASSETS.aboutHero}
-      ctaLabel="Explore our services"
-      ctaTo="/services"
+      ctaLabel="See our project case studies"
+      ctaTo="/case-studies"
     />
     <AboutSection showIntro={false} onLearnMoreServices={onLearnMoreServices} onBookConsultation={onBookConsultation} />
+    <StrategicPrioritiesSection id="about-priorities" />
     <FounderProfileSection />
+    <AiFrameworkSection onBookConsultation={onBookConsultation} />
     <ApproachSection onBookConsultation={onBookConsultation} />
   </>
 );

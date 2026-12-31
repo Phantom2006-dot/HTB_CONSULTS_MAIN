@@ -28,7 +28,7 @@ export const Footer: React.FC<FooterProps> = ({ onOpenPolicy }) => {
             <h2 className="text-xs font-bold uppercase tracking-[0.16em] text-[#FFB81C]">Our Core Services</h2>
             <ul className="grid gap-2 text-xs leading-5 text-slate-300">
               {SERVICES.map((service) => (
-                <li key={service.id}><Link to={`/services#${service.id}`} className="focus-visible-brand rounded-sm hover:text-white hover:underline">{service.name}</Link></li>
+                <li key={service.id}><Link to={service.path} className="focus-visible-brand rounded-sm hover:text-white hover:underline">{service.name}</Link></li>
               ))}
             </ul>
           </div>
@@ -42,6 +42,8 @@ export const Footer: React.FC<FooterProps> = ({ onOpenPolicy }) => {
               <li><Link to="/about#approach" className="focus-visible-brand rounded-sm hover:text-white">Our Approach</Link></li>
               <li><Link to="/case-studies" className="focus-visible-brand rounded-sm hover:text-white">Case Studies</Link></li>
               <li><Link to="/insights" className="focus-visible-brand rounded-sm hover:text-white">Insights & Articles</Link></li>
+              <li><Link to="/publishing" className="focus-visible-brand rounded-sm hover:text-white">Publishing</Link></li>
+              <li><Link to="/foundersclub" className="focus-visible-brand rounded-sm hover:text-white">Founders Club</Link></li>
               <li><a href={ACADEMY_SITE_URL} target="_blank" rel="noopener noreferrer" className="focus-visible-brand rounded-sm hover:text-white">Academy</a></li>
               <li><Link to="/contact" className="focus-visible-brand rounded-sm hover:text-white">Contact</Link></li>
             </ul>

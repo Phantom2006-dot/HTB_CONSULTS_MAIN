@@ -1,3 +1,4 @@
+import { servicePages } from './servicePages';
 import { ServiceItem, CaseStudy, InsightArticle, AcademyCourse } from '../types';
 import { VISUAL_ASSETS } from './visualAssets';
 import { INSIGHT_ARTICLE_CONTENT } from './articleContent';
@@ -11,8 +12,8 @@ export const SITE_SEO = {
 };
 
 export const INSIGHTS_PAGE_SEO = {
-  title: 'Insights & Articles | HTB Consult',
-  description: 'Practical guidance to help organisations and entrepreneurs make clearer decisions, improve operations and deliver change.',
+  title: 'Business Analysis, Process Mapping & Digital Delivery Guides | HTB Consult',
+  description: 'Read HTB Consult guides on testing business ideas, planning a minimum viable product, mapping processes and managing digital change in a growing business.',
   keywords: 'HTB Consult insights, business strategy, business analysis, process improvement, digital transformation',
   shareImage: VISUAL_ASSETS.insightsHero,
 };
@@ -50,6 +51,21 @@ export const FOUR_PILLARS = [
     description: 'Working with you from planning to implementation.',
     icon: 'Users',
   },
+];
+
+export const STRATEGIC_PRIORITIES = [
+  { title: 'AI Adoption & Enablement', description: 'Responsible, practical adoption of AI that starts from your business needs.' },
+  { title: 'Digital Transformation', description: 'Technology and software shaped around how your organisation works.' },
+  { title: 'Process & Continuous Improvement', description: 'Finding where work gets stuck and improving it step by step.' },
+  { title: 'Change Management & Workforce Development', description: 'Helping people adopt change and build the skills to sustain it.' },
+];
+
+export const AI_FRAMEWORK_STEPS = [
+  { title: 'Assess', description: 'Understand your goals, readiness and where AI could help.' },
+  { title: 'Analyse', description: 'Examine processes, data and constraints to find the real opportunities.' },
+  { title: 'Design', description: 'Shape practical, responsible solutions around your people and systems.' },
+  { title: 'Implement', description: 'Put the change into practice with your team.' },
+  { title: 'Improve', description: 'Review results and keep refining.' },
 ];
 
 export const CORE_VALUES = [
@@ -109,6 +125,7 @@ export const APPROACH_STEPS = [
 export const SERVICES: ServiceItem[] = [
   {
     id: 'service-strategy',
+    path: '/services/business-strategy',
     name: 'Business Strategy & Growth',
     shortTagline: 'Strategic support for real business progress.',
     scriptPhrase: 'Ideas. Strategy. Growth. Results.',
@@ -142,6 +159,7 @@ export const SERVICES: ServiceItem[] = [
   },
   {
     id: 'service-analysis',
+    path: '/services/business-analysis',
     name: 'Business Analysis & Requirements',
     shortTagline: 'Turning ideas into clear requirements.',
     scriptPhrase: 'Ideas. Analysis. Solutions. Delivery.',
@@ -170,6 +188,7 @@ export const SERVICES: ServiceItem[] = [
   },
   {
     id: 'service-transformation',
+    path: '/services/digital-transformation',
     name: 'Digital Transformation & Software Solutions',
     shortTagline: 'Turning ideas into practical digital solutions.',
     scriptPhrase: 'Ideas. Technology. People. Real Results.',
@@ -198,6 +217,7 @@ export const SERVICES: ServiceItem[] = [
   },
   {
     id: 'service-process',
+    path: '/services/process-improvement',
     name: 'Process Improvement & Automation',
     shortTagline: 'Turn complex processes into simple, effective solutions.',
     scriptPhrase: 'Simpler Processes. Greater Results.',
@@ -226,6 +246,7 @@ export const SERVICES: ServiceItem[] = [
   },
   {
     id: 'service-delivery',
+    path: '/services/project-delivery',
     name: 'Product, Project & Delivery Management',
     shortTagline: 'From planning to delivery, we make it work.',
     scriptPhrase: 'Plan. Coordinate. Deliver. Create Lasting Value.',
@@ -254,6 +275,7 @@ export const SERVICES: ServiceItem[] = [
   },
   {
     id: 'service-bid',
+    path: '/services/bid-writing',
     name: 'Bid Writing, Tender Support & Training',
     shortTagline: 'Helping you win and deliver more opportunities.',
     scriptPhrase: 'Strategic Bids. Real Opportunities.',
@@ -396,9 +418,10 @@ export const INSIGHTS_ARTICLES: InsightArticle[] = [
     keyTakeaway: 'An MVP is the smallest reliable, usable product that tests a defined value proposition—not a rushed or incomplete version of the idea.',
     relatedTopics: ['Business Analysis', 'MVP', 'Product Development', 'Digital Transformation', 'Agile'],
     internalLinks: [
-      { label: 'Business Analysis & Requirements', href: '/services#service-analysis' },
-      { label: 'Digital Transformation & Software Solutions', href: '/services#service-transformation' },
-      { label: 'Product, Project & Delivery Management', href: '/services#service-delivery' },
+      { label: 'Bespoke software development', href: '/services/software-development' },
+      { label: 'Business Analysis & Requirements', href: '/services/business-analysis' },
+      { label: 'Digital Transformation & Software Solutions', href: '/services/digital-transformation' },
+      { label: 'Product, Project & Delivery Management', href: '/services/project-delivery' },
     ],
   },
   {
@@ -422,9 +445,9 @@ export const INSIGHTS_ARTICLES: InsightArticle[] = [
     keyTakeaway: 'A viable idea moves from concept to sustainable outcomes through clear problem definition, opportunity validation, strategy, requirements, phased execution and continuous improvement.',
     relatedTopics: ['Strategy', 'Entrepreneurship', 'Execution'],
     internalLinks: [
-      { label: 'Business Strategy & Growth', href: '/services#service-strategy' },
-      { label: 'Business Analysis & Requirements', href: '/services#service-analysis' },
-      { label: 'Product, Project & Delivery Management', href: '/services#service-delivery' },
+      { label: 'Business Strategy & Growth', href: '/services/business-strategy' },
+      { label: 'Business Analysis & Requirements', href: '/services/business-analysis' },
+      { label: 'Product, Project & Delivery Management', href: '/services/project-delivery' },
     ],
   },
   {
@@ -448,9 +471,9 @@ export const INSIGHTS_ARTICLES: InsightArticle[] = [
     keyTakeaway: 'Map how work actually happens, then prioritise evidence-led improvements before choosing technology.',
     relatedTopics: ['AS-IS vs TO-BE', 'Workflow Optimisation', 'Efficiency'],
     internalLinks: [
-      { label: 'Business Analysis & Requirements', href: '/services#service-analysis' },
-      { label: 'Process Improvement & Automation', href: '/services#service-process' },
-      { label: 'Digital Transformation & Software Solutions', href: '/services#service-transformation' },
+      { label: 'Business Analysis & Requirements', href: '/services/business-analysis' },
+      { label: 'Business process improvement consultancy', href: '/services/process-improvement' },
+      { label: 'Digital Transformation & Software Solutions', href: '/services/digital-transformation' },
     ],
   },
   {
@@ -474,9 +497,9 @@ export const INSIGHTS_ARTICLES: InsightArticle[] = [
     keyTakeaway: 'Judge digital transformation by business outcomes, not the number of tools introduced.',
     relatedTopics: ['SMEs', 'Cloud Tech', 'Modernisation'],
     internalLinks: [
-      { label: 'Business Analysis & Requirements', href: '/services#service-analysis' },
-      { label: 'Digital Transformation & Software Solutions', href: '/services#service-transformation' },
-      { label: 'Process Improvement & Automation', href: '/services#service-process' },
+      { label: 'Business Analysis & Requirements', href: '/services/business-analysis' },
+      { label: 'Digital Transformation & Software Solutions', href: '/services/digital-transformation' },
+      { label: 'Business process improvement consultancy', href: '/services/process-improvement' },
     ],
   },
 ];
@@ -530,3 +553,46 @@ export const FAQS = [
     answer: 'Yes, we provide an initial 30-minute consultation free of charge via Microsoft Teams to discuss your challenge, explore practical options, and see how HTB Consult can best support you.',
   },
 ];
+
+export const PAGE_SEO: Record<string, { title: string; description: string }> = {
+  '/': {
+    title: 'Business Analysis & Process Improvement Consultancy UK | HTB Consult',
+    description: 'HTB Consult helps UK organisations define requirements, improve processes and deliver digital change. Based in Chesterfield, Derbyshire.',
+  },
+  '/about': {
+    title: 'About HTB Consult | Business Consultants in Chesterfield',
+    description: 'Meet founder Oluwasegun Ajibola and discover how our Chesterfield consultancy helps UK teams define requirements, improve processes and deliver digital projects.',
+  },
+  '/services': {
+    title: 'Business & Digital Transformation Consulting Services | HTB Consult',
+    description: 'Explore support with business strategy, requirements, digital transformation, process improvement, project delivery and tender writing.',
+  },
+  '/case-studies': {
+    title: 'Business Consulting Case Studies | HTB Consult',
+    description: 'Read three HTB Consult case studies covering Microsoft Dynamics 365 in healthcare, Salesforce enquiry handling and HR cloud migration.',
+  },
+  '/academy': {
+    title: 'Professional Training & Business Analysis Courses | HTB Academy',
+    description: 'Explore practical training in business analysis, process improvement, change management and project delivery through HTB Consult Academy.',
+  },
+  ...Object.fromEntries(servicePages.map(page => [page.path, {
+    title: page.heading + ' | HTB Consult',
+    description: page.description,
+  }])),
+  '/services/process-improvement': {
+    title: 'Business Process Improvement Consultancy | HTB Consult',
+    description: 'Find where requests get held up, map handovers and test improvements with HTB Consult. Based in Chesterfield, serving Sheffield and organisations across the UK.',
+  },
+  '/publishing': {
+    title: 'HTB Consult Publishing | Books and Author Services',
+    description: 'An independent imprint for personal growth, leadership, entrepreneurship and professional learning. Explore our books and enquire about publishing with us.',
+  },
+  '/foundersclub': {
+    title: 'HTB Founders Club | HTB Consult',
+    description: 'A paid membership community for aspiring and established entrepreneurs to explore ideas, challenge assumptions and decide what to test next.',
+  },
+  '/contact': {
+    title: 'Contact HTB Consult | Business Consultancy in Chesterfield',
+    description: 'Discuss your project with our Chesterfield consultancy. Book a free 30-minute online consultation for business analysis, process improvement or digital change.',
+  },
+};
